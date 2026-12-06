@@ -32,33 +32,7 @@ Mostly learning by building, breaking and fixing.
 
 ---
 
-## ⚡ Projects in Progress
-
-- **[CAIRA](https://github.com/Dazzanova/CAIRA)**  
-  A research framework for evaluating AI incident-response agents
-  under adversarial evidence, with a focus on calibration and auditability.
-
-- **[KleinGPT](https://github.com/Dazzanova/KleinGPT)**  
-  Implementing language models from scratch in Python, exploring tokenization, training pipelines, attention mechanisms, and Transformer architecture.
-
-- **[Parking Lot OOP](https://github.com/Dazzanova/parking-lot-oop)**  
-  A C++ parking system exploring polymorphism, RAII, smart pointers,
-  and the Strategy pattern.
-
-- **[GoodCode](https://github.com/Dazzanova/GoodCode)**  
-  A structured space for DSA practice, problem solving, and revision.
-
-[all repositories →](https://github.com/Dazzanova?tab=repositories)
-
----
-
-## 🛠️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=cpp,python,rust,pytorch,linux,docker,git" height="40" alt="C++, Python, Rust, PyTorch, Linux, Docker, Git"/>
-
----
-
-## 🔎 Current Focus
+## Currently:
 
 - Building a Redis-like server in Rust to understand Linux internals and systems programming.
 - Digging into edge cases, regression testing, and system behavior.
@@ -72,7 +46,7 @@ Mostly learning by building, breaking and fixing.
 
 ---
 
-## 🌐 Connect
+## Lets connect
 
 <p align="center">
   <a href="https://github.com/Dazzanova">
