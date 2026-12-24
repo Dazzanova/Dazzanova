@@ -1,10 +1,9 @@
-# Hey, I'm Daz👋
-
-Someone who likes to understand how things work under the hood.
-
-Lately, I have been building across systems, developer tools, and ML — from low-level services in Rust to language models built from scratch.
-
-Mostly learning by building, breaking and fixing.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
+    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
+  </picture>
+</p>
 
 ---
 
@@ -31,32 +30,3 @@ Mostly learning by building, breaking and fixing.
 </div>
 
 ---
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="mochi-dark.svg">
-    <img alt="Mochi, whose mood follows my commits" src="mochi-light.svg" width="830">
-  </picture>
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dazzanova/Dazzanova/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## Lets connect
-
-<p align="center">
-  <a href="https://github.com/Dazzanova">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/heyy-anand-here">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:foranandnair@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
