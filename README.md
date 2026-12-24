@@ -30,3 +30,19 @@
 </div>
 
 ---
+<div align=center >
+<table>
+  <tr>
+    <td>
+      <a href="https://getopenpass.dev/@Dazzanova/badges?badge=merged">
+        <img src="https://getopenpass.dev/badge/Dazzanova/merged.svg" alt="Pull requests merged into projects you don't own" width="180">
+      </a>
+    </td>
+    <td>
+      <a href="https://getopenpass.dev/@Dazzanova/badges?badge=projects">
+        <img src="https://getopenpass.dev/badge/Dazzanova/projects.svg" alt="Different projects that merged your work" width="180">
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
