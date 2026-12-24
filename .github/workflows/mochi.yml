@@ -13,5 +13,5 @@ jobs:
       - uses: sohamd22/mochi-github@v1
         with:
           name: Daz
-          role: building systems, dev tools, and ML
-          fields: C++, system internals, ML
+          role: learning and building systems, dev tools, and ML
+          fields: C++, Python, Typescript, Rust
